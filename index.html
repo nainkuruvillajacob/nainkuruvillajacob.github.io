@@ -1,66 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio and resume of Nain Kuruvilla Jacob, B.Tech Artificial Intelligence and Data Science student.">
+  <meta name="description" content="Portfolio and resume of Nain Kuruvilla Jacob, B.Tech Artificial Intelligence and Data Science student focused on software development, AI agent security and data analysis.">
+  <meta name="theme-color" content="#0b1020">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nain Kuruvilla Jacob | Resume & Portfolio">
+  <meta property="og:description" content="B.Tech AI & Data Science student building secure, tested software. See my projects on AI agent security, data analysis and Python.">
+  <meta property="og:url" content="https://nainkuruvillajacob.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236ee7ff'/%3E%3Cstop offset='1' stop-color='%23a78bfa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Ctext x='50' y='66' font-size='52' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='%230b1020'%3ENJ%3C/text%3E%3C/svg%3E">
   <title>Nain Kuruvilla Jacob | Resume & Portfolio</title>
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.setAttribute("data-theme", saved);
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
   <header class="site-header">
     <nav class="nav container">
-      <a class="brand" href="#home">Nain Kuruvilla Jacob</a>
-      <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#certifications">Certifications</a>
-        <a href="#achievements">Achievements</a>
-        <a href="#contact">Contact</a>
+      <a class="brand" href="#home"><span class="brand-mark">NJ</span> Nain Kuruvilla Jacob</a>
+      <div class="nav-right">
+        <div class="nav-links" id="nav-links">
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#github">Live GitHub</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme" title="Toggle theme"></button>
+        <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
       </div>
     </nav>
   </header>
 
-  <main>
+  <main id="main">
     <section id="home" class="hero">
+      <canvas id="bg" aria-hidden="true"></canvas>
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="blob blob-2" aria-hidden="true"></div>
       <div class="container hero-content">
         <p class="eyebrow">B.Tech • Artificial Intelligence & Data Science</p>
-        <h1>Nain Kuruvilla Jacob</h1>
-        <p class="hero-subtitle">Aspiring Software Developer & Cybersecurity Enthusiast</p>
+        <h1>Nain Kuruvilla <span class="gradient-text">Jacob</span></h1>
+        <p class="hero-subtitle">I'm into <span class="typed" id="typed" data-words='["cybersecurity.","AI agent security.","data analysis.","software development.","Python."]'>cybersecurity.</span><span class="cursor" aria-hidden="true">|</span></p>
         <p class="hero-text">B.Tech student specializing in Artificial Intelligence and Data Science, with a growing focus on software development, cybersecurity, and practical technology solutions.</p>
         <div class="hero-actions">
           <a class="button primary" href="#projects">View Projects</a>
           <a class="button secondary" href="https://www.linkedin.com/in/nain-kuruvilla-jacob-ba0655383" target="_blank" rel="noopener">LinkedIn</a>
           <a class="button secondary" href="https://github.com/nainkuruvillajacob" target="_blank" rel="noopener">GitHub</a>
         </div>
+        <ul class="hero-stats" aria-label="Highlights">
+          <li><strong data-count="4">4</strong><span>Projects</span></li>
+          <li><strong data-count="4">4</strong><span>Certifications</span></li>
+          <li><strong data-count="3" data-suffix="rd">3rd</strong><span>Intercollege CTF</span></li>
+        </ul>
       </div>
+      <a class="scroll-hint" href="#about" aria-label="Scroll to About"><span></span></a>
     </section>
 
     <section id="about" class="section">
       <div class="container">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <p class="eyebrow">About Me</p>
           <h2>Developing practical expertise in technology</h2>
         </div>
-        <div class="card about-card">
+        <div class="card about-card reveal glow">
           <p>I am a second-year B.Tech student specializing in Artificial Intelligence and Data Science at Rajagiri School of Engineering and Technology. I am building a strong technical foundation in Python, SQL, C-Programming, HTML, and software development, with a keen interest in cybersecurity. My objective is to establish a career in software development or cybersecurity while continuously strengthening my technical expertise and applying my skills to practical projects.</p>
+          <p>Recently I have been working on securing an AI sales assistant against prompt-injection style attacks and on fixing and analysing a legacy fleet-maintenance service, directing AI coding tools while checking their work against tests.</p>
         </div>
       </div>
     </section>
 
     <section id="education" class="section alt">
       <div class="container">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <p class="eyebrow">Education</p>
           <h2>Academic Background</h2>
         </div>
-        <div class="card timeline-card">
+        <div class="card timeline-card reveal glow">
           <div>
             <h3>B.Tech in Artificial Intelligence & Data Science</h3>
             <p class="muted">Rajagiri School of Engineering and Technology</p>
@@ -72,29 +101,56 @@
 
     <section id="skills" class="section">
       <div class="container">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <p class="eyebrow">Technical Skills</p>
           <h2>Programming & Development Skills</h2>
         </div>
-        <div class="skills-grid">
-          <div class="skill">Python</div>
-          <div class="skill">SQL</div>
-          <div class="skill">C-Programming</div>
-          <div class="skill">HTML</div>
-          <div class="skill">C#</div>
+        <div class="skills-grid stagger">
+          <div class="skill reveal">Python</div>
+          <div class="skill reveal">SQL</div>
+          <div class="skill reveal">C-Programming</div>
+          <div class="skill reveal">HTML</div>
+          <div class="skill reveal">C#</div>
+          <div class="skill reveal">pandas</div>
+          <div class="skill reveal">pytest</div>
+          <div class="skill reveal">Git & GitHub</div>
         </div>
       </div>
     </section>
 
     <section id="projects" class="section alt">
       <div class="container">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <p class="eyebrow">Projects</p>
           <h2>Things I have built</h2>
         </div>
-        <div class="projects-grid">
-          <article class="card project-card">
+        <div class="projects-grid stagger">
+          <article class="card project-card reveal glow">
             <div class="project-number">01</div>
+            <h3>AI Agent Security Fix</h3>
+            <p>Hardened a practice AI sales assistant that failed five attack tests. Replaced trust in the model with design rules: access limited to the verified customer, discounts above 10% need manager approval, every email needs human approval, and replies can only link to ibm.com. Contact-form text is read by a separate tool-less reader, so attacker-written notes never reach the model that can act. All 9 tests pass: 5 attacks blocked and 4 everyday jobs still working.</p>
+            <div class="tags">
+              <span>Python</span><span>AI Agent Security</span><span>Prompt Injection</span><span>pytest</span><span>IBM Bob</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/nainkuruvillajacob/ai-agent-security-fix" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="card project-card reveal glow">
+            <div class="project-number">02</div>
+            <h3>KM-Wächter Legacy Fix</h3>
+            <p>Fixed and modernized a legacy fleet-maintenance service: corrected the wear calculation, stopped cars with no service reading from being falsely flagged, and fixed a report crash and a wrong average. Added tests (19 passing) and a pandas analysis of 120 cars showing that mileage and age did not predict breakdowns, while distance since last service, daily kilometres and load did. Built a 0-100 risk score from those factors.</p>
+            <div class="tags">
+              <span>Python</span><span>pandas</span><span>pytest</span><span>Data Analysis</span><span>Refactoring</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/nainkuruvillajacob/proov-km-waechter-fix" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="card project-card reveal glow">
+            <div class="project-number">03</div>
             <h3>Hotel Management System</h3>
             <p>A database-driven hotel management application developed using Python and SQL, with Python-SQL connectivity to work with stored hotel data and operations.</p>
             <div class="tags">
@@ -102,8 +158,8 @@
             </div>
           </article>
 
-          <article class="card project-card">
-            <div class="project-number">02</div>
+          <article class="card project-card reveal glow">
+            <div class="project-number">04</div>
             <h3>Number Guessing Game</h3>
             <p>An interactive Python game where the user tries to guess a randomly generated number between 1 and 100, using Python libraries for random number generation and game logic.</p>
             <div class="tags">
@@ -111,31 +167,49 @@
             </div>
           </article>
         </div>
-</div>
+        <p class="project-note reveal">The first two projects are ProoV guided challenges built around fictional scenarios (a practice sales assistant and the made-up company Vossberg Mobility).</p>
+      </div>
     </section>
 
-    <section id="certifications" class="section">
+    <section id="github" class="section">
       <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Certifications</p>
-          <h2>Learning & credentials</h2>
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Live from GitHub</p>
+          <h2>What I'm shipping right now</h2>
         </div>
-        <div class="cert-grid">
-          <div class="card cert-card"><h3>Frontend Development</h3><p>Udemy</p></div>
-          <div class="card cert-card"><h3>Prompt Engineering</h3><p>AWS Skill Builder</p></div>
-          <div class="card cert-card"><h3>Umbraco Professional Certification</h3><p>Umbraco</p></div>
-          <div class="card cert-card"><h3>Cybersecurity Certification</h3><p>IBM SkillsBuild</p></div>
+        <div class="gh-stats reveal" id="gh-stats" aria-live="polite">
+          <div class="gh-stat"><strong id="gh-repos">–</strong><span>Public repos</span></div>
+          <div class="gh-stat"><strong id="gh-followers">–</strong><span>Followers</span></div>
+          <div class="gh-stat"><strong id="gh-updated">–</strong><span>Last push</span></div>
+        </div>
+        <div class="gh-repos" id="gh-list" aria-live="polite">
+          <p class="muted" id="gh-status">Loading latest repositories…</p>
         </div>
       </div>
     </section>
 
-    <section id="achievements" class="section alt">
+    <section id="certifications" class="section alt">
       <div class="container">
-        <div class="section-heading">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Certifications</p>
+          <h2>Learning & credentials</h2>
+        </div>
+        <div class="cert-grid stagger">
+          <div class="card cert-card reveal glow"><h3>Frontend Development</h3><p>Udemy</p></div>
+          <div class="card cert-card reveal glow"><h3>Prompt Engineering</h3><p>AWS Skill Builder</p></div>
+          <div class="card cert-card reveal glow"><h3>Umbraco Professional Certification</h3><p>Umbraco</p></div>
+          <div class="card cert-card reveal glow"><h3>Cybersecurity Certification</h3><p>IBM SkillsBuild</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
           <p class="eyebrow">Achievements</p>
           <h2>Highlights</h2>
         </div>
-        <div class="card achievement-card">
+        <div class="card achievement-card reveal glow">
           <span class="achievement-icon">3rd</span>
           <div>
             <h3>Intercollege CTF Event</h3>
@@ -147,21 +221,21 @@
 
     <section id="contact" class="section contact-section">
       <div class="container">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <p class="eyebrow">Contact</p>
           <h2>Let's connect</h2>
         </div>
-        <div class="contact-grid">
-          <a class="card contact-card" href="mailto:nainkuruvilla@gmail.com">
+        <div class="contact-grid stagger">
+          <a class="card contact-card reveal" href="mailto:nainkuruvilla@gmail.com">
             <span>Email</span><strong>nainkuruvilla@gmail.com</strong>
           </a>
-          <a class="card contact-card" href="tel:7902931637">
+          <a class="card contact-card reveal" href="tel:7902931637">
             <span>Phone</span><strong>7902931637</strong>
           </a>
-          <a class="card contact-card" href="https://github.com/nainkuruvillajacob" target="_blank" rel="noopener">
+          <a class="card contact-card reveal" href="https://github.com/nainkuruvillajacob" target="_blank" rel="noopener">
             <span>GitHub</span><strong>@nainkuruvillajacob</strong>
           </a>
-          <a class="card contact-card" href="https://www.linkedin.com/in/nain-kuruvilla-jacob-ba0655383" target="_blank" rel="noopener">
+          <a class="card contact-card reveal" href="https://www.linkedin.com/in/nain-kuruvilla-jacob-ba0655383" target="_blank" rel="noopener">
             <span>LinkedIn</span><strong>View my profile</strong>
           </a>
         </div>
